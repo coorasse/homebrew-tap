@@ -1,6 +1,6 @@
 cask "gitto" do
-  version "0.5.0"
-  sha256 "a2d376653eca498c2d7c140fe01e4e34f24d785ceb5cd53c88cc53a33a8d9dd4"
+  version "0.6.0"
+  sha256 "56d99d32d9f754ba545d76136eb51624ac9ed195531dba135a6a288bb3167626"
 
   url "https://github.com/coorasse/gitto-releases/releases/download/v#{version}/gitto-macos.dmg"
   name "gitto"
